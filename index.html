@@ -35,6 +35,8 @@ input[type=checkbox]{appearance:none;width:32px;height:16px;border-radius:8px;ba
 #film-cap b{font-size:32px;line-height:1.1;font-weight:600;letter-spacing:-.02em}#film-cap small{font-size:12px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;opacity:.88}
 #film-bar{position:fixed;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.18);z-index:6}#film-bar i{display:block;height:100%;width:0;background:#fff}
 #film-stop{position:fixed;right:24px;top:24px;z-index:7;height:40px;padding:0 16px;border-radius:20px;background:rgba(20,20,18,.55);color:#fff;border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px);cursor:pointer;font:inherit}
+@media(max-width:1500px) and (min-width:821px){#scale{bottom:88px}}
+@media(max-width:820px){#bar{flex-wrap:wrap;justify-content:center;overflow:visible}#bar i{display:none}#bar #clear,#bar #ref{display:none}#bar button{padding:0 11px}#zoom{bottom:128px}#scale{bottom:128px}#info,#cmp{bottom:128px}}
 @media(max-width:820px){#film-cap{left:24px;bottom:40px}#film-cap b{font-size:24px}}
 </style>
 </head>
